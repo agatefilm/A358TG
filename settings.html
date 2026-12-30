@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inställningar | A358TG Ritteknik med CAD och BIM</title>
+<script src="js/tema.js?v=cb5c04be"></script>
+<link rel="stylesheet" href="css/style.css?v=5cbd4b6c">
+</head>
+<body class="lararsida">
+<a class="skip" href="#main">Hoppa till innehållet</a>
+<!--bygg:huvud--><header class="site-top"><div class="wrap">
+  <a class="brand" href="index.html">A358TG · Ritteknik med CAD och BIM</a>
+  <button class="menyknapp" type="button" aria-expanded="false" aria-controls="huvudmeny"><span aria-hidden="true">☰</span> <span class="mtxt">Meny</span></button>
+  <nav class="huvudmeny" id="huvudmeny" aria-label="Huvudmeny"><a href="index.html" data-hem>Kursstart</a><a href="konton.html">Program och filer</a><a href="datum.html">Planera</a><a href="ovningar.html">Öva</a><a href="inlamningar.html">Inlämningar</a><a href="tentan.html">Tentan</a><a href="hjalp.html">Hjälp</a></nav>
+</div></header><!--/bygg:huvud-->
+<main id="main">
+<div class="hero"><div class="wrap">
+  <div class="eyebrow"><!--bygg:etikett-->För läraren<!--/bygg:etikett--></div>
+  <h1>Inställningar</h1>
+  <p class="lead">Kursens uppgifter, länkar till Canvas, filmer och datum. Allt skrivs på ett enda ställe.</p>
+</div></div>
+<div class="pagewrap">
+<section class="panel"><h2>Så gör du</h2><ol><li>Fyll i fälten.</li><li>Tryck <strong>Spara i mappen</strong> och välj mappen <code>Webbsida</code>. Webbläsaren frågar om sidan får ändra i den.</li><li>Tryck F5 på kurssidan. Filmer, länkar och datum syns direkt.</li></ol><p>Har du ändrat kursens namn eller kod dubbelklickar du också på <code>Bygg_allt.bat</code>. Är webbplatsen publicerad lägger du upp mappen på nytt.</p><details><summary>Finns inte knappen, eller fungerar den inte?</summary><p>Knappen finns i Chrome och Edge. Annars laddar du ner båda filerna. Lägg <code>config.json</code> i <code>Webbsida</code> och <code>config.js</code> i <code>Webbsida/data</code>, och ersätt de gamla. Lägger du bara dit den första händer inget förrän du kör <code>Bygg_allt.bat</code>.</p></details><p id="lage" class="notebox info" hidden></p><p><label>Fortsätt på en config.json som du redan har: <input type="file" id="cfgfile" accept="application/json,.json"></label></p></section>
+<form id="cfgform" class="larform" novalidate>
+<section class="panel"><h2>1. Kursen</h2><div class="rad2">
+<label>Kurskod <input type="text" data-path="kurs.kod"></label><label>Kursnamn <input type="text" data-path="kurs.namn"></label>
+<label>Kurstillfälle <small>till exempel HT 2027</small><input type="text" data-path="kurs.ar"></label><label>Högskolepoäng <small>till exempel 6 hp</small><input type="text" data-path="kurs.hp"></label>
+<label>Lärare <small>används i Canvastexterna</small><input type="text" data-path="kurs.larare"></label><label>Uppdaterad <small>visas i sidfoten</small><input type="date" data-path="kurs.uppdaterad"></label></div>
+<label>Webbplatsens adress <small>till exempel https://anvandare.github.io/kurs/ · behövs för länkarna från Canvas</small><input type="url" data-path="kurs.bas_url" data-url></label>
+<label>Schema i KronoX <small>hela adressen till kursens schema</small><input type="url" data-path="kurs.kronox" data-url></label></section>
+<section class="panel"><h2>2. Länkar till Canvas</h2><p>Skapa sidorna och uppgifterna i Canvas först. Öppna dem sedan som student och kopiera adressen, utan <code>/edit</code> på slutet.</p>
+<div class="tablewrap"><table class="data" id="canvastabell"><caption>Nyckeln används på sidorna som data-canvas="nyckel"</caption><thead><tr><th scope="col">Nyckel</th><th scope="col">Vad det är</th><th scope="col">Adress</th><th scope="col"><span class="sr-only">Ta bort</span></th></tr></thead><tbody></tbody></table></div>
+<p><button type="button" class="btn secondary small" id="nycanvas">Lägg till en länk</button></p><div id="kurscanvas"></div>
+<label>Upplåsning och krav i Canvas <small>en påminnelse till dig, visas på sidan Länkar till Canvas</small><textarea data-path="canvas_villkor" rows="2"></textarea></label></section>
+<section class="panel"><h2>3. Filmer från HB Play</h2><p>Klistra in hela inbäddningskoden eller bara adressen. Titeln hämtas från koden om den finns.</p>
+<div class="tablewrap"><table class="data" id="filmtabell"><caption>En film per modul</caption><thead><tr><th scope="col">Modul</th><th scope="col">Inbäddningskod eller adress</th><th scope="col">Filmens titel</th><th scope="col">Läge</th></tr></thead><tbody></tbody></table></div></section>
+<section class="panel"><h2>4. Datum</h2><p>Lämna ett fält tomt om datumet bara ska stå i Canvas. Då visar webbplatsen ”se Canvas”.</p>
+<div class="tablewrap"><table class="data" id="datumtabell"><caption>Visas på Datum, på startsidan och på inlämningarna</caption><thead><tr><th scope="col">Vad</th><th scope="col">Dag och tid</th><th scope="col">Typ</th></tr></thead><tbody></tbody></table></div>
+<label class="kryss"><input type="checkbox" data-path="datum.preliminara"> Datumen är preliminära</label></section>
+<section class="panel"><h2>5. Hur sidan beter sig</h2>
+<label class="kryss"><input type="checkbox" data-path="progression.spara"> Visa framsteg (sparas bara i studentens webbläsare)</label>
+<label class="kryss"><input type="checkbox" data-path="visa.film_efter_klick"> Hämta filmer först när studenten klickar</label>
+<label class="kryss"><input type="checkbox" data-path="visa.canvasknapp"> Visa knappen Till Canvas högst upp på alla sidor</label>
+<label>Gräns i Quiz B, procent <small>gäller bara js/quiz-klassisk.js</small><input type="number" min="1" max="100" data-path="progression.quiz_godkand_procent"></label></section>
+<div class="sparrad"><button type="button" class="btn" id="spara">Spara i mappen</button><button type="button" class="btn secondary" id="ladda">Ladda ner config.json</button><button type="button" class="btn secondary" id="laddajs">Ladda ner config.js</button><button type="button" class="btn secondary" id="kopiera">Kopiera config.json</button><span id="status" role="status" aria-live="polite"></span></div>
+</form>
+<details><summary>Visa filen</summary><pre id="visning"></pre></details>
+</div>
+</main>
+<!--bygg:bladdra--><!--/bygg:bladdra-->
+<!--bygg:fot--><footer class="site-foot"><a href="index.html"><span data-kurs="kod">A358TG</span> <span data-kurs="namn">Ritteknik med CAD och BIM</span></a> · <a href="#" data-canvas="start">Kursrummet i Canvas</a> · <a href="om-sajten.html">Om webbplatsen</a> · uppdaterad <span data-kurs="uppdaterad">2026-12-26</span></footer><!--/bygg:fot-->
+<script src="data/modules.js?v=052ba9ac" defer></script>
+<script src="js/installningar.js?v=8e8a2ea2" defer></script>
+<script src="js/main.js?v=04f2d1f3" defer></script>
+</body>
+</html>
