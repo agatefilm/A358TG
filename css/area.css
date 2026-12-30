@@ -1,0 +1,103 @@
+/* area.css · areaövningen i modul 3 */
+.areaov{}
+.prova{background:var(--bg);border:1px solid var(--kant);border-radius:14px;padding:18px 20px;margin:0 0 22px}
+.prova .pv-steg,.panel .prova .pv-steg{margin:0 0 8px;font-size:1.05rem}
+.pv-bank{margin-top:18px;padding-top:18px;border-top:1px solid var(--kant)}
+.pv-q,.pv-led{margin:0 0 10px;font-size:1.05rem}
+.pv-led{margin-top:14px;font-weight:bold}
+.pv-rad{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}
+.pv-etikett{min-width:96px;font-weight:bold;font-size:.92rem}
+.pv-val{font:inherit;font-size:.95rem;min-height:40px;padding:7px 14px;border:1px solid var(--blamussla);border-radius:10px;background:var(--yta);color:var(--text);cursor:pointer;text-align:left}
+.pv-val:hover{background:var(--info-bakgrund)}
+.pv-val[aria-pressed="true"]{background:var(--knapp);border-color:var(--knapp);color:var(--knapp-text)}
+.pv-bild{background:#fff;color:#152938;border:1px solid var(--kant);border-radius:12px;padding:12px;margin:12px 0;overflow-x:auto}
+.pv-bild svg{display:block;width:100%;height:auto;max-width:720px;margin:0 auto}
+.pv-se{min-height:0}
+.pv-se:empty{display:none}
+.pv-se ul{margin:6px 0;padding-left:20px}
+.pv-se p{margin:6px 0}
+.pv-se.fel,.pv-se.ok{border-radius:10px;padding:8px 14px}
+.pv-se.fel{background:var(--fel-bakgrund)}
+.pv-se.ok{background:var(--ok-bakgrund)}
+.pv-reglage{margin:0 0 12px;max-width:560px}
+.pv-reglage label{display:block;font-weight:bold;font-size:.95rem;margin-bottom:4px}
+.pv-reglage output{font-variant-numeric:tabular-nums}
+.pv-reglage input{width:100%;height:32px;accent-color:var(--knapp);cursor:pointer}
+.pv-fragor{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));gap:12px}
+.pv-kort{background:var(--yta);border:1px solid var(--kant);border-radius:12px;padding:12px 14px}
+.pv-kort p{margin:0 0 8px;font-weight:bold}
+.pv-kort .pv-rad{margin:0 0 6px}
+.pv-logg{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
+.pv-logg li{display:grid;grid-template-columns:190px 1fr 1fr;gap:12px;background:var(--yta);border:1px solid var(--kant);border-radius:10px;padding:10px 14px}
+.eget-bed .pv-val{min-height:34px;padding:4px 14px}
+@media(max-width:760px){.prova{padding:14px 10px}
+.pv-etikett{min-width:100%}
+.pv-logg li{grid-template-columns:minmax(0,1fr);gap:4px}
+.pv-bild{padding:6px;margin-left:-4px;margin-right:-4px}
+.pv-bild svg{font-size:21px}
+.pv-bild text[font-size="13"]{font-size:18px}}
+@media print{.prova,.eget-bed{display:none}}
+/* Övningen "Area från planritning". Bygger på klasserna i style.css (panel, prova, pv-*). */
+section.panel[id^="area"]{scroll-margin-top:72px}
+.ar-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 4px;padding:0;list-style:none}
+.ar-nav a{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 14px;border:1px solid var(--kant);border-radius:999px;background:var(--yta);color:var(--text);text-decoration:none;font-size:.95rem}
+.ar-nav a:hover{border-color:var(--blamussla);background:var(--bg)}
+.ar-nav b{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--norrsken);color:#fff;font-size:.85rem}
+.ar-ok{font-weight:bold;color:var(--kontroll)}
+.ar-dold{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[data-area]+h3,.panel [data-area]+h3{margin-top:34px;padding-top:22px;border-top:1px solid var(--kant)}
+.ar-tva{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:28px;align-items:start}
+.ar-fig{position:sticky;top:78px}
+.ar-ex{align-items:start}
+.ar-ex.ar-utan{grid-template-columns:minmax(0,1fr)}
+.ar-ex .ar-falt:first-child{margin-top:4px}
+.ar-ex .ar-fig{position:static}
+#main .ar-delar{margin:34px 0 0;padding-top:22px;border-top:1px solid var(--kant)}
+.ar-stegen>.ar-steg:first-child{margin-top:0;padding-top:12px;border-top:0}
+.ar-steg{margin:18px 0 0;padding:16px 0 0;border-top:1px solid var(--kant)}
+.ar-steg>h3,.panel .ar-steg>h3{margin:0 0 10px;font-size:1.08rem}
+.ar-bild{user-select:none}
+.ar-dras svg{touch-action:none;cursor:grab}
+.ar-dras svg:active{cursor:grabbing}
+.ar-ytor{margin-top:4px}
+[data-area="A"] .ar-bild [data-yta]{cursor:pointer}
+.ar-dra{display:grid;grid-template-columns:44px 1fr 44px;gap:10px;align-items:center}
+.ar-dra button{min-height:44px;padding:0;text-align:center;font-size:1.3rem;line-height:1}
+.ar-falt{margin:16px 0;max-width:760px}
+.ar-falt>label,.ar-lasf>label,.ar-lab{display:block;margin:0 0 4px;font-weight:bold;font-size:.95rem}
+.ar-rad{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+#main .ar-in{width:130px;min-height:44px;padding:8px 12px;border:1px solid var(--dampad);border-radius:10px;background:var(--yta);color:var(--text);font:inherit;font-variant-numeric:tabular-nums}
+#main .ar-in:focus-visible{outline:3px solid var(--blamussla);outline-offset:1px}
+#main .ar-in[readonly]{background:var(--info-bakgrund);border-style:dashed}
+#main .ar-in[aria-invalid="true"]{border:2px solid var(--risk)}
+#main .ar-in[aria-invalid="false"]{border:2px solid var(--kontroll)}
+.ar-enhet{color:var(--dampad)}
+.ar-kolla{min-height:44px}
+.ar-se{margin:8px 0 0;max-width:760px}
+.ar-se .pv-rad{margin:8px 0 6px}
+.ar-se ol,.ar-se ul{margin:6px 0;padding-left:22px}
+.ar-stor{font-size:1.7rem;font-weight:bold;font-variant-numeric:tabular-nums;margin:0}
+.ar-klar{margin:8px 0 0;color:var(--dampad)}
+.ar-klar:empty{display:none}
+.ar-las{display:flex;flex-wrap:wrap;gap:12px 26px;margin:0 0 12px}
+#main .ar-las .ar-in{width:112px}
+.ar-lucka{display:grid;gap:10px;margin:0 0 12px}
+.ar-lrad{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#main .ar-lrad .ar-in{width:86px}
+.ar-lrad strong{min-width:104px}
+.ar-exh,.panel .ar-exh{margin:6px 0 6px;font-family:var(--typsnitt-rubrik);font-size:1.08rem}
+.ar-ext{min-height:6.4em;margin:0 0 12px;max-width:760px}
+.ar-par{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.ar-bt{margin:0 0 -4px;font-weight:bold}
+.ar-plats{margin:0 0 18px;padding:26px 20px;border:2px dashed var(--kant);border-radius:14px;background:var(--bg);text-align:center}
+.ar-plats img{display:block;max-width:100%;height:auto;margin:0 auto}
+.ar-plats p{margin:0;color:var(--dampad)}
+.ar-ors{flex-direction:column;align-items:stretch}
+#main textarea[id^="ar"]{display:block;width:100%;max-width:760px;margin:4px 0 10px;padding:10px 12px;border:1px solid var(--dampad);border-radius:10px;font:inherit}
+.ar-tr{border:2px solid var(--norrsken)}
+button:disabled{cursor:default}
+.pv-val:disabled{background:var(--yta);color:var(--dampad);border-color:var(--kant)}
+.pv-val[aria-pressed="true"]:disabled{background:var(--dampad);border-color:var(--dampad);color:var(--yta)}
+@media(max-width:900px){.ar-par,.ar-tva{grid-template-columns:1fr}.ar-tva{gap:0}.ar-fig{position:static}}
+@media(max-width:640px){.ar-bild{padding:6px}.pv-etikett{min-width:100%}#main .ar-falt .ar-in{width:104px}.ar-lrad strong{min-width:100%}}
+@media print{.ar-steg[hidden]{display:block}}

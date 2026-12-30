@@ -1,0 +1,102 @@
+{
+ "modul": 10,
+ "titel": "Huset: bära, torrt och varmt",
+ "fragor": [
+  {
+   "nr": 1,
+   "niva": "förstå",
+   "fraga": "Varför sitter ångspärren innanför isoleringen och inte utanför?",
+   "alternativ": {
+    "A": "Fukten ska stoppas innan den når det kalla",
+    "B": "Den skyddar isoleringen från möss och insekter",
+    "C": "Den är lättast att montera där"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Det gör den inte särskilt bra.",
+    "C": "Det är sant, men det är inte skälet."
+   },
+   "fb": "Varm luft bär fukt. Möter den det kalla längst ut blir den till vatten."
+  },
+  {
+   "nr": 2,
+   "niva": "tillämpa",
+   "fraga": "En vägg på 60 m² har U-värdet 0,2. Det är 21 inne och 9 minusgrader ute. Hur mycket tappar den?",
+   "alternativ": {
+    "A": "144 W",
+    "B": "360 W",
+    "C": "3 600 W"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Du räknade med skillnaden 12. Från minus 9 till plus 21 är det 30 grader.",
+    "C": "En nolla för mycket."
+   },
+   "fb": "0,2 · 60 · 30 = 360 W."
+  },
+  {
+   "nr": 3,
+   "niva": "minnas",
+   "fraga": "Vad är återbruk?",
+   "alternativ": {
+    "A": "Att krossa gammal betong till fyllning",
+    "B": "Att elda rivningsvirke och ta vara på värmen",
+    "C": "Att använda en dörr en gång till"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Det är återvinning. Materialet blir något annat.",
+    "B": "Det är energiåtervinning."
+   },
+   "fb": "Saken används igen som den är."
+  },
+  {
+   "nr": 4,
+   "niva": "analysera",
+   "fraga": "Efter en renovering är det blött i väggen bakom ett nytt eluttag. Vad är troligast?",
+   "alternativ": {
+    "A": "Rören fram till det nya uttaget läcker",
+    "B": "Någon har skurit i ångspärren",
+    "C": "Panelen är för tunn"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Det går inget vatten i elrör.",
+    "C": "Panelen skyddar mot regn, men det här kommer inifrån."
+   },
+   "fb": "Hålet släpper ut fuktig luft i isoleringen. Därför finns installationsskiktet."
+  },
+  {
+   "nr": 5,
+   "niva": "tillämpa",
+   "fraga": "Rörmokaren vill göra ett hål i en bärande vägg. Vem ska säga ja?",
+   "alternativ": {
+    "A": "Konstruktören",
+    "B": "Arkitekten, som har ritat väggen",
+    "C": "Byggherren, som betalar"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Arkitekten bestämmer hur det ser ut, inte vad som bär.",
+    "C": "Byggherren kan bestämma mycket, men inte vad väggen tål."
+   },
+   "fb": "Lasten måste hitta ner till marken. Det räknar konstruktören på."
+  },
+  {
+   "nr": 6,
+   "niva": "värdera",
+   "fraga": "Vilket påstående går lättast att kontrollera?",
+   "alternativ": {
+    "A": "Vi arbetar alltid med hållbarhet i fokus",
+    "B": "Vårt nya hus är klimatsmart från grunden",
+    "C": "Stommen halverade klimatpåverkan mot förra huset"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Fokus går inte att mäta.",
+    "B": "Klimatsmart har ingen fast betydelse."
+   },
+   "fb": "Det säger vad, hur mycket och jämfört med vad. Då går det att fråga efter siffrorna."
+  }
+ ]
+}

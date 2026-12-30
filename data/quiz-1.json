@@ -1,0 +1,102 @@
+{
+ "modul": 1,
+ "titel": "Vilken handling gäller?",
+ "fragor": [
+  {
+   "nr": 1,
+   "niva": "minnas",
+   "fraga": "Vem beslutar om bygglov för en villa?",
+   "alternativ": {
+    "A": "Länsstyrelsen i det län där huset ska stå",
+    "B": "Boverket, efter att grannarna har hörts",
+    "C": "Kommunen"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Länsstyrelsen kan pröva ett överklagande, men den beslutar inte från början.",
+    "B": "Boverket skriver regler. Det beslutar inte om enskilda hus."
+   },
+   "fb": "Kommunens byggnadsnämnd prövar huset mot detaljplanen."
+  },
+  {
+   "nr": 2,
+   "niva": "förstå",
+   "fraga": "Rörmokaren ska byta en ventil i ett hus från 1998 och vill veta var röret går. Vilken handling är bäst?",
+   "alternativ": {
+    "A": "Relationshandlingen",
+    "B": "Bygglovshandlingen från 1998",
+    "C": "Bygghandlingen som huset byggdes efter"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Bygglovet visar huset i stora drag. Rören syns inte.",
+    "C": "Den visar hur det var tänkt. Något kan ha ändrats på bygget."
+   },
+   "fb": "Relationshandlingen visar hur det faktiskt blev, om någon har fört in ändringarna."
+  },
+  {
+   "nr": 3,
+   "niva": "tillämpa",
+   "fraga": "En granne vill veta hur många meter det blir från huset till tomtgränsen. Vilken ritning visar du?",
+   "alternativ": {
+    "A": "Planritningen, med alla mått på huset",
+    "B": "Situationsplanen",
+    "C": "Fasaden mot den grannens tomt"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Planen visar huset inuti men inte tomten.",
+    "C": "Fasaden visar höjd och utseende. Avståndet i sidled syns inte."
+   },
+   "fb": "Situationsplanen visar huset på tomten."
+  },
+  {
+   "nr": 4,
+   "niva": "tillämpa",
+   "fraga": "Planen säger att dörren är 900, förteckningen säger 1000. Dörrarna beställs i dag. Vad gör du?",
+   "alternativ": {
+    "A": "Beställer enligt planen, som har senast datum",
+    "B": "Beställer enligt förteckningen, som är mest detaljerad",
+    "C": "Frågar och väntar med beställningen"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Datumet säger inte vilken uppgift som är rätt.",
+    "B": "Detaljerad är inte samma sak som riktig."
+   },
+   "fb": "Den som gissar tar över ansvaret för ett beslut som någon annan skulle ha fattat."
+  },
+  {
+   "nr": 5,
+   "niva": "analysera",
+   "fraga": "Målaren undrar vilken kulör rum 204 ska ha. På planen står bara numret. Varför är det inte ett fel?",
+   "alternativ": {
+    "A": "Kulören bestäms alltid på plats av målaren",
+    "B": "Uppgiften ska stå på ett enda ställe",
+    "C": "Planen är för liten för att rymma text om ytor"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Då skulle ingen veta vad som är beställt.",
+    "C": "Det finns plats. Men då kan två papper börja säga olika."
+   },
+   "fb": "Rumsnumret leder till rumsbeskrivningen. Står samma sak på två ställen ändras den förr eller senare bara på det ena."
+  },
+  {
+   "nr": 6,
+   "niva": "värdera",
+   "fraga": "Entreprenören har flyttat en vägg 200 mm på plats, och allt fungerar. Räcker det?",
+   "alternativ": {
+    "A": "Nej, ändringen ska in i relationshandlingen",
+    "B": "Ja, om beställaren har varit där och sett väggen",
+    "C": "Ja, om väggen inte är bärande"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Beställaren flyttar, säljer eller glömmer. Papperet finns kvar.",
+    "C": "Den som ska borra i väggen om tio år behöver veta det i alla fall."
+   },
+   "fb": "Nästa person utgår från ritningen. Är den fel börjar nästa misstag där."
+  }
+ ]
+}
