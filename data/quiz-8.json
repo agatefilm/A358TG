@@ -1,0 +1,102 @@
+{
+ "modul": 8,
+ "titel": "AutoCAD: från plan till PDF",
+ "fragor": [
+  {
+   "nr": 1,
+   "niva": "förstå",
+   "fraga": "Varför lägger man möblerna på ett eget lager?",
+   "alternativ": {
+    "A": "För att filen ska bli mindre",
+    "B": "För att möblerna ska få en egen färg på skärmen",
+    "C": "För att kunna släcka dem utan att radera"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Lager påverkar knappt filens storlek.",
+    "B": "Färgen är en bonus. Det är inte skälet."
+   },
+   "fb": "Samma fil kan då bli en ritning med möbler och en utan."
+  },
+  {
+   "nr": 2,
+   "niva": "tillämpa",
+   "fraga": "Tjugo stolar är infogade som samma block. Alla ska bli 50 mm bredare. Vad gör du?",
+   "alternativ": {
+    "A": "Ändrar blocket en gång",
+    "B": "Skalar varje stol för sig",
+    "C": "Raderar dem och ritar en ny som jag kopierar"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Tjugo chanser att göra fel.",
+    "C": "Det går, men då börjar du om i onödan."
+   },
+   "fb": "Alla exemplar läser samma beskrivning."
+  },
+  {
+   "nr": 3,
+   "niva": "förstå",
+   "fraga": "Skalan i fönstret är inte låst. Du dubbelklickar i det och rullar på hjulet. Vad händer?",
+   "alternativ": {
+    "A": "Bladet zoomar in, men skalan är kvar",
+    "B": "Modellen ändrar storlek",
+    "C": "Skalan ändras till något udda"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Det gäller när du står på bladet, utanför fönstret.",
+    "B": "Modellen är alltid i verklig storlek."
+   },
+   "fb": "Inne i fönstret är zoom detsamma som att byta skala. Lås den."
+  },
+  {
+   "nr": 4,
+   "niva": "analysera",
+   "fraga": "En PDF har rätt namnruta med 1:50, men en vägg på 6 m är 86 mm på papperet. Vad är troligast?",
+   "alternativ": {
+    "A": "Väggen är ritad fel i modellen",
+    "B": "Fit to paper var valt vid utskriften",
+    "C": "Fel lager var tänt"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Då hade bara den väggen varit fel. Kontrollera ett mått till så ser du.",
+    "C": "Lager ändrar inte storleken."
+   },
+   "fb": "6000 / 50 = 120 mm. 86 är ungefär 70 procent, precis som när ett A3 krymps till A4."
+  },
+  {
+   "nr": 5,
+   "niva": "tillämpa",
+   "fraga": "Arkitekten har skickat en ny version av planen med samma filnamn. Hur får du in den?",
+   "alternativ": {
+    "A": "Lägger den nya filen i samma mapp och laddar om",
+    "B": "Kopierar linjerna från den nya filen till min",
+    "C": "Ritar in skillnaderna för hand på ett eget lager"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Då har du två planer ovanpå varandra och ingen länk.",
+    "C": "Det går fort att missa något, och nästa version kommer på fredag."
+   },
+   "fb": "Länken pekar på filnamnet. Reload hämtar det som ligger där."
+  },
+  {
+   "nr": 6,
+   "niva": "värdera",
+   "fraga": "Du hinner bara kontrollera en sak innan ritningen skickas. Vad väljer du?",
+   "alternativ": {
+    "A": "Att alla lager har rätt färg",
+    "B": "Att texten ligger snyggt",
+    "C": "Ett känt mått i PDF:en"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Färgerna försvinner ändå i svartvitt.",
+    "B": "Snyggt är trevligt, men ingen bygger fel för det."
+   },
+   "fb": "Ett enda kontrollmätt mått avslöjar fel enhet, fel skala och Fit to paper på samma gång."
+  }
+ ]
+}

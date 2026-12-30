@@ -1,0 +1,102 @@
+{
+ "modul": 11,
+ "titel": "BIM och Revit: ett rum, många ritningar",
+ "fragor": [
+  {
+   "nr": 1,
+   "niva": "förstå",
+   "fraga": "Du flyttar en dörr i planen. Fasaden ändras direkt. Varför?",
+   "alternativ": {
+    "A": "Revit ritar om fasaden efter ett tag",
+    "B": "Båda är vyer av samma modell",
+    "C": "Fasaden är länkad som en xref"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Det finns inget att rita om. Fasaden räknas fram.",
+    "C": "Xref är en länk mellan två filer. Här finns bara en."
+   },
+   "fb": "Ändringen görs i modellen, och alla vyer läser den."
+  },
+  {
+   "nr": 2,
+   "niva": "tillämpa",
+   "fraga": "Alla fönster av en typ ska bli 1300 breda i stället för 1200. Vad gör du?",
+   "alternativ": {
+    "A": "Ändrar bredden i typen",
+    "B": "Markerar ett fönster och drar i kanten",
+    "C": "Byter typ på varje fönster för sig"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Det går inte. Bredden hör till typen.",
+    "C": "Det fungerar, men du riskerar att missa ett."
+   },
+   "fb": "En ändring i typen slår igenom på alla. Byt namn på den också."
+  },
+  {
+   "nr": 3,
+   "niva": "analysera",
+   "fraga": "Dörrlistan säger 9 dörrar. Du räknar till 8 på planen. Vad är troligast?",
+   "alternativ": {
+    "A": "Listan är gammal och måste uppdateras",
+    "B": "Någon har skrivit fel antal i listan",
+    "C": "Två dörrar ligger på samma ställe"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Listor i Revit är alltid aktuella.",
+    "B": "Antalet går inte att skriva in för hand. Det räknas."
+   },
+   "fb": "Klicka på raderna i listan, så lyser dubbletten upp."
+  },
+  {
+   "nr": 4,
+   "niva": "tillämpa",
+   "fraga": "Ett rör ligger 150 mm under golvet och syns inte i planen. Vad ändrar du?",
+   "alternativ": {
+    "A": "Rörets höjd",
+    "B": "View Depth",
+    "C": "Skalan på vyn"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Röret ligger rätt. Det är vyn som inte ser det.",
+    "C": "Skalan påverkar storleken, inte vad som visas."
+   },
+   "fb": "View Depth säger hur djupt vyn tittar under golvet."
+  },
+  {
+   "nr": 5,
+   "niva": "minnas",
+   "fraga": "Vad är IFC?",
+   "alternativ": {
+    "A": "Ett öppet format för att dela modeller",
+    "B": "En detaljeringsnivå mellan 200 och 300",
+    "C": "Ett tillägg till Revit för installationer"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Det är LOD du tänker på.",
+    "C": "Det finns sådana tillägg, men IFC är ett filformat."
+   },
+   "fb": "Med IFC kan den som inte har Revit ändå läsa modellen."
+  },
+  {
+   "nr": 6,
+   "niva": "värdera",
+   "fraga": "Beställaren vill köpa in all gips efter en modell på LOD 200. Vad säger du?",
+   "alternativ": {
+    "A": "Det går bra, för modellen räknar rätt",
+    "B": "Det går inte, för modeller kan aldrig ge mängder",
+    "C": "Mängden räcker för en budget, inte för en beställning"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Den räknar rätt på det som är ritat. Men skivor på båda sidor, spill och öppningar är kanske inte med.",
+    "B": "Det kan de, om de är tillräckligt noggranna för frågan."
+   },
+   "fb": "En siffra är bara så bra som det den räknar på."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "modul": 6,
+ "titel": "Symboler, och det planen döljer",
+ "fragor": [
+  {
+   "nr": 1,
+   "niva": "minnas",
+   "fraga": "Var hittar du vad en okänd symbol betyder?",
+   "alternativ": {
+    "A": "I en svensk standard som gäller alla ritningar",
+    "B": "I förklaringen på bladet",
+    "C": "I rumsbeskrivningen för det rummet"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Det finns standarder, men VVS-symboler skiljer sig ändå mellan projekt.",
+    "C": "Den handlar om ytor och utrustning, inte om symboler."
+   },
+   "fb": "Förklaringen gäller före allt annat på just den ritningen."
+  },
+  {
+   "nr": 2,
+   "niva": "tillämpa",
+   "fraga": "Tilluften i en lägenhet är 35 l/s. Köket har 10 och badrummet 15 i frånluft. Vad blir kvar till WC?",
+   "alternativ": {
+    "A": "10 l/s",
+    "B": "25 l/s",
+    "C": "60 l/s"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Det är summan av kök och bad.",
+    "C": "Du lade ihop allt i stället för att dra ifrån."
+   },
+   "fb": "35 − 10 − 15 = 10."
+  },
+  {
+   "nr": 3,
+   "niva": "förstå",
+   "fraga": "Varför har sovrummet tilluft men ingen frånluft?",
+   "alternativ": {
+    "A": "Frånluft låter för mycket för ett sovrum",
+    "B": "Fönstret räcker för att få ut luften",
+    "C": "Luften ska röra sig mot de fuktiga rummen"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Ljudet går att dämpa. Det är riktningen som är skälet.",
+    "B": "Då skulle värmen försvinna, och luften gå åt fel håll."
+   },
+   "fb": "Ren luft in där man sover, fuktig luft ut där det är vått."
+  },
+  {
+   "nr": 4,
+   "niva": "tillämpa",
+   "fraga": "Ett avlopp ska luta 1:60 på en sträcka av 4,8 m. Hur mycket faller det?",
+   "alternativ": {
+    "A": "80 mm",
+    "B": "288 mm",
+    "C": "12,5 mm"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Du multiplicerade med 60 i stället för att dela.",
+    "C": "Du delade 60 med 4,8."
+   },
+   "fb": "4800 / 60 = 80 mm."
+  },
+  {
+   "nr": 5,
+   "niva": "analysera",
+   "fraga": "I planen ligger ett kallvattenrör rakt över en ventilationskanal. Vad vet du säkert?",
+   "alternativ": {
+    "A": "Att de krockar och att någon måste flytta sig",
+    "B": "Att röret ligger ovanpå kanalen",
+    "C": "Att de ligger på samma plats i sidled"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Det kan skilja en meter i höjd mellan dem.",
+    "B": "Vad som är ritat överst säger inget om höjden."
+   },
+   "fb": "Planen visar läget, aldrig höjden. Svaret finns i text, sektion eller modell."
+  },
+  {
+   "nr": 6,
+   "niva": "värdera",
+   "fraga": "Ett avloppsrör, en kanal och ett vattenrör ska korsa varandra i samma undertak. Vem får bestämma sin plats först?",
+   "alternativ": {
+    "A": "Kanalen, för den är störst",
+    "B": "Avloppet",
+    "C": "Vattenröret, för det är viktigast för de boende"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Störst ger inte minst frihet. En kanal kan gå runt.",
+    "C": "Vattenröret är böjligast av alla. Det kan gå nästan var som helst."
+   },
+   "fb": "Avloppet måste luta hela vägen. Det har minst valfrihet och planeras först."
+  }
+ ]
+}

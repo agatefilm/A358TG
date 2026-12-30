@@ -1,0 +1,102 @@
+{
+ "modul": 4,
+ "titel": "Vyer och E-metoden",
+ "fragor": [
+  {
+   "nr": 1,
+   "niva": "minnas",
+   "fraga": "Var ligger vyn uppifrån i E-metoden?",
+   "alternativ": {
+    "A": "Ovanför framvyn, eftersom du tittar uppifrån",
+    "B": "Under framvyn",
+    "C": "Till vänster om framvyn"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Så är det i A-metoden.",
+    "C": "Där ligger vyn från höger."
+   },
+   "fb": "Kroppen välts mot dig, så att ovansidan hamnar nedanför."
+  },
+  {
+   "nr": 2,
+   "niva": "tillämpa",
+   "fraga": "Kroppen har ett hål i sin högra sida. I vilken vy syns hålet som en cirkel, och var ligger vyn i E-metoden?",
+   "alternativ": {
+    "A": "I vyn från höger, till vänster om framvyn",
+    "B": "I vyn från höger, till höger om framvyn",
+    "C": "I vyn uppifrån, under framvyn"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Det är platsen i A-metoden.",
+    "C": "Uppifrån syns hålet bara som streckade linjer."
+   },
+   "fb": "Du måste titta rakt in i hålet för att se cirkeln."
+  },
+  {
+   "nr": 3,
+   "niva": "förstå",
+   "fraga": "Du står öster om huset och tittar mot det. Vilken fasad ser du, och vad är till vänster?",
+   "alternativ": {
+    "A": "Östra fasaden, med norr till vänster",
+    "B": "Västra fasaden, med söder till vänster",
+    "C": "Östra fasaden, med söder till vänster"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Vänd dig mot väster. Norr är då till höger.",
+    "B": "Fasaden heter efter det håll den vetter mot, alltså öster."
+   },
+   "fb": "Tittar du mot väster är söder till vänster och norr till höger."
+  },
+  {
+   "nr": 4,
+   "niva": "analysera",
+   "fraga": "Två vyer visar samma balk. Den ena är 300 hög, den andra 280, och de ligger bredvid varandra. Vad är troligast?",
+   "alternativ": {
+    "A": "Balken är konisk",
+    "B": "Någon av vyerna är fel",
+    "C": "Vyerna har olika skala"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Då hade det synts som en sned linje i framvyn.",
+    "C": "Vyer på samma rad har samma skala om inget annat står."
+   },
+   "fb": "Vyer bredvid varandra delar höjden. Gör de inte det är en av dem fel."
+  },
+  {
+   "nr": 5,
+   "niva": "tillämpa",
+   "fraga": "Du ritar väggarna i ett rum runt planen. Var hamnar väggen mot söder?",
+   "alternativ": {
+    "A": "Ovanför planen, som framvyn",
+    "B": "Till höger om planen",
+    "C": "Nedanför planen"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Där hamnar väggen mot norr.",
+    "B": "Där hamnar väggen mot öster."
+   },
+   "fb": "Väggen viks ut åt det håll den står."
+  },
+  {
+   "nr": 6,
+   "niva": "värdera",
+   "fraga": "En tillverkare i USA skickar en ritning utan symbol för metoden. Vad gör du?",
+   "alternativ": {
+    "A": "Antar E-metoden, eftersom vi är i Sverige",
+    "B": "Antar A-metoden, eftersom de är i USA",
+    "C": "Frågar innan jag bygger"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Ritningen gjordes inte här.",
+    "B": "Troligt men inte säkert. En spegelvänd detalj kostar mer än ett mejl."
+   },
+   "fb": "När två tolkningar är möjliga är en fråga den billigaste lösningen."
+  }
+ ]
+}

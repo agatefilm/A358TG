@@ -1,0 +1,102 @@
+{
+ "modul": 3,
+ "titel": "Mått och area",
+ "fragor": [
+  {
+   "nr": 1,
+   "niva": "tillämpa",
+   "fraga": "En vägg är 6000. Från vänster: vägg 1300, fönster 1500, vägg 1100, dörr 900. Hur lång är den sista väggbiten?",
+   "alternativ": {
+    "A": "1200",
+    "B": "1300",
+    "C": "4800"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Räkna ihop de fyra delarna en gång till.",
+    "C": "Det är summan av delarna, inte det som är kvar."
+   },
+   "fb": "1300 + 1500 + 1100 + 900 = 4800. 6000 − 4800 = 1200."
+  },
+  {
+   "nr": 2,
+   "niva": "förstå",
+   "fraga": "Kommunen vill veta husets bruttoarea. Hur mäter du?",
+   "alternativ": {
+    "A": "Till ytterväggarnas insida, utan innerväggar",
+    "B": "Till ytterväggarnas utsida, på alla plan",
+    "C": "Bara golvet i rummen, summerat för hela huset"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Till insidan är boarea, och då räknas innerväggarna med.",
+    "C": "Det är det golvläggaren behöver."
+   },
+   "fb": "BTA räknas till utsidan, på alla våningsplan."
+  },
+  {
+   "nr": 3,
+   "niva": "tillämpa",
+   "fraga": "Ett hus är 9 × 6 m utvändigt. Ytterväggarna är 300 mm. Hur stor är arean till väggarnas insida?",
+   "alternativ": {
+    "A": "54,0 m²",
+    "B": "48,6 m²",
+    "C": "45,4 m²"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Det är arean till utsidan.",
+    "B": "Du drog bara av väggen på en sida. Det finns en vägg i varje ände."
+   },
+   "fb": "(9 − 0,6) · (6 − 0,6) = 8,4 · 5,4 = 45,36 m²."
+  },
+  {
+   "nr": 4,
+   "niva": "analysera",
+   "fraga": "Ett L-hus räknas på två sätt: 72 m² och 78 m². Vad är den troligaste orsaken?",
+   "alternativ": {
+    "A": "Hörnet är räknat två gånger",
+    "B": "Väggarna är med i den ena men inte i den andra",
+    "C": "Den ena är räknad i fot"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Det kan hända, men då hade skillnaden följt väggarna runt hela huset.",
+    "C": "Då hade skillnaden varit mycket större."
+   },
+   "fb": "När delarna överlappar räknas hörnet med två gånger. Rita gränsen mellan delarna."
+  },
+  {
+   "nr": 5,
+   "niva": "tillämpa",
+   "fraga": "Ett tak stiger 1,2 m på 3 m. Vilken lutning är det i procent?",
+   "alternativ": {
+    "A": "22 %",
+    "B": "40 %",
+    "C": "250 %"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "22 är ungefär graderna, inte procenten.",
+    "C": "Du delade åt fel håll."
+   },
+   "fb": "1,2 / 3 = 0,40. Alltså 40 procent, eller ungefär 22 grader."
+  },
+  {
+   "nr": 6,
+   "niva": "värdera",
+   "fraga": "AutoCAD säger 23 250 000. Kursaren skriver 23 250 m² i namnrutan. Hur märker du felet snabbast?",
+   "alternativ": {
+    "A": "Jag räknar om det med miniräknaren två gånger",
+    "B": "Jag öppnar filen och kör kommandot igen",
+    "C": "Jag jämför med ett känt rum"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Räknar du likadant blir felet likadant.",
+    "B": "Kommandot svarar rätt. Felet ligger i omvandlingen."
+   },
+   "fb": "23 250 m² är tre fotbollsplaner. En snabb jämförelse avslöjar nästan alla fel med nollor. Rätt svar är 23,25 m²."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "modul": 9,
+ "titel": "Mät och rita en sal",
+ "fragor": [
+  {
+   "nr": 1,
+   "niva": "minnas",
+   "fraga": "Vad är bröstning?",
+   "alternativ": {
+    "A": "Fönstrets höjd",
+    "B": "Från golvet till fönstrets underkant",
+    "C": "Från fönstrets överkant till taket"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Fönstret har en egen höjd. Bröstningen är väggen under.",
+    "C": "Den delen brukar inte ha något eget namn på ritningen."
+   },
+   "fb": "Utan bröstning vet ingen hur högt fönstret ska sitta."
+  },
+  {
+   "nr": 2,
+   "niva": "tillämpa",
+   "fraga": "Ett fönster har bröstning 900 och höjd 1300. På vilken höjd ligger överkanten?",
+   "alternativ": {
+    "A": "2200",
+    "B": "400",
+    "C": "1300"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Du drog av i stället för att lägga till.",
+    "C": "Det är bara fönstrets egen höjd."
+   },
+   "fb": "900 + 1300 = 2200. Den linjen får du med OFFSET från golvet."
+  },
+  {
+   "nr": 3,
+   "niva": "förstå",
+   "fraga": "Du tittar mot den västra väggen inifrån rummet. Dörren sitter i väggens norra ände. Var hamnar den i väggvyn?",
+   "alternativ": {
+    "A": "Till vänster",
+    "B": "Mitt på väggen",
+    "C": "Till höger"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Då måste du ha stått utanför huset.",
+    "B": "Läget i sidled ändras inte för att du viker ut väggen."
+   },
+   "fb": "Tittar du mot väster är norr till höger."
+  },
+  {
+   "nr": 4,
+   "niva": "analysera",
+   "fraga": "Salens båda diagonaler är lika långa, men rummet ser snett ut på din ritning. Var letar du?",
+   "alternativ": {
+    "A": "I ritningen",
+    "B": "I salen, jag måste mäta om",
+    "C": "I måttbandet"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Lika diagonaler säger att rummet är rakt.",
+    "C": "Ett fel i måttbandet hade gjort båda lika fel."
+   },
+   "fb": "Mätningen håller. Någon linje i ritningen är sned, troligen för att du klickade i stället för att skriva måttet."
+  },
+  {
+   "nr": 5,
+   "niva": "värdera",
+   "fraga": "Salen låses om fem minuter och du hinner med ett mått till. Vilket väljer du?",
+   "alternativ": {
+    "A": "Antalet stolar i salen",
+    "B": "Takhöjden",
+    "C": "Tavlans färg och skick"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Dem kan du räkna på ett foto.",
+    "C": "Den syns också på ett foto."
+   },
+   "fb": "Välj det som varken syns på en bild eller går att räkna fram."
+  },
+  {
+   "nr": 6,
+   "niva": "värdera",
+   "fraga": "Vilket argument är starkast för att behålla de gamla innerdörrarna?",
+   "alternativ": {
+    "A": "De är hela, och nya ger klimatpåverkan utan nytta",
+    "B": "Det är alltid bättre att återbruka än att köpa nytt",
+    "C": "De är gamla och därför värda att bevara i alla lägen"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Ordet alltid gör påståendet lätt att motbevisa.",
+    "C": "Ålder är inget skäl i sig. Vad är det som är värt att bevara?"
+   },
+   "fb": "Ett argument som går att kontrollera på plats är starkare än en princip."
+  }
+ ]
+}

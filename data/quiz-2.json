@@ -1,0 +1,102 @@
+{
+ "modul": 2,
+ "titel": "Bladet: nummer, linjer och skala",
+ "fragor": [
+  {
+   "nr": 1,
+   "niva": "tillämpa",
+   "fraga": "En vägg är 62 mm på en ritning i 1:50. Hur lång är den i verkligheten?",
+   "alternativ": {
+    "A": "3,1 m",
+    "B": "1,24 m",
+    "C": "6,2 m"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Du delade med 50. Verkligheten är större än papperet.",
+    "C": "Det stämmer i skala 1:100."
+   },
+   "fb": "62 · 50 = 3100 mm, alltså 3,1 m."
+  },
+  {
+   "nr": 2,
+   "niva": "förstå",
+   "fraga": "En punktstreckad rektangel ligger ovanför köksbänken i en plan. Vad är det troligen?",
+   "alternativ": {
+    "A": "En lucka i golvet under bänken",
+    "B": "Ett överskåp",
+    "C": "En bänk som ska rivas"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Det som är dolt under något ritas streckat, utan punkter.",
+    "C": "Rivning visas på andra sätt, och det ska stå i förklaringen."
+   },
+   "fb": "Punktstreckat betyder ovanför snittet."
+  },
+  {
+   "nr": 3,
+   "niva": "analysera",
+   "fraga": "På skalstocken är 5 m lika med 35 mm på papperet. I namnrutan står 1:100. Vad har hänt?",
+   "alternativ": {
+    "A": "Ritaren har skrivit fel skala i rutan",
+    "B": "Skalstocken är ritad i 1:200",
+    "C": "Bladet har krympt vid utskriften"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Det kan hända, men ett A3 på A4 ger just faktorn 0,7.",
+    "B": "Då hade 5 m varit 25 mm."
+   },
+   "fb": "I 1:100 ska 5 m vara 50 mm. 35 är 70 procent av 50, precis som när A3 skrivs ut på A4."
+  },
+  {
+   "nr": 4,
+   "niva": "minnas",
+   "fraga": "Vad visar ett revideringsmoln?",
+   "alternativ": {
+    "A": "Var på ritningen något har ändrats",
+    "B": "Vad som har ändrats och vem som gjorde det",
+    "C": "Att ritningen inte är godkänd"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Det står i ändringstabellen.",
+    "C": "Det säger statusen i namnrutan."
+   },
+   "fb": "Molnet visar var, tabellen säger vad."
+  },
+  {
+   "nr": 5,
+   "niva": "tillämpa",
+   "fraga": "Du ska välja skala för ett rum på 9 × 7 m på ett A4. Ritytan är ungefär 270 × 160 mm. Vilken är den största skala som ryms?",
+   "alternativ": {
+    "A": "1:20",
+    "B": "1:100",
+    "C": "1:50"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "9000 / 20 = 450 mm. Det är nästan dubbelt så brett som papperet.",
+    "B": "Det ryms, men en större skala ryms också."
+   },
+   "fb": "9000 / 50 = 180 mm och 7000 / 50 = 140 mm."
+  },
+  {
+   "nr": 6,
+   "niva": "värdera",
+   "fraga": "Ritningen saknar ett mått som du behöver i dag. Du har en linjal och en utskrift. Vad är klokast?",
+   "alternativ": {
+    "A": "Mäta tre gånger och ta medelvärdet",
+    "B": "Räkna fram det ur andra mått eller fråga",
+    "C": "Mäta, och lägga på 50 mm i marginal"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Tre mätningar på en krympt utskrift ger samma fel tre gånger.",
+    "C": "Då bygger du in ett fel med flit."
+   },
+   "fb": "Måttkedjan ger ofta svaret. Annars är det en fråga till den som ritade."
+  }
+ ]
+}

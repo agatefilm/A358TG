@@ -1,0 +1,102 @@
+{
+ "modul": 5,
+ "titel": "Snitt: följ pilen",
+ "fragor": [
+  {
+   "nr": 1,
+   "niva": "förstå",
+   "fraga": "En vägg är tjock och fylld i sektionen, en annan är bara ett tunt streck. Vad betyder skillnaden?",
+   "alternativ": {
+    "A": "Den tjocka är yttervägg, den tunna innervägg",
+    "B": "Den tjocka skärs, den tunna ligger längre bort",
+    "C": "Den tjocka är bärande, den tunna är det inte"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "En innervägg som skärs är också tjock.",
+    "C": "Bärande väggar märks på andra sätt, i konstruktörens ritningar."
+   },
+   "fb": "Svärtan säger var väggen är i förhållande till snittet."
+  },
+  {
+   "nr": 2,
+   "niva": "tillämpa",
+   "fraga": "Golvet ligger på +0,00 och bjälklagets undersida på +2,55. Bjälklaget är 350 mm. På vilken nivå ligger golvet ovanför, om det ligger direkt på bjälklaget?",
+   "alternativ": {
+    "A": "+2,90",
+    "B": "+2,20",
+    "C": "+6,05"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Du drog av i stället för att lägga till.",
+    "C": "350 mm är 0,35 m, inte 3,5 m."
+   },
+   "fb": "2,55 + 0,35 = 2,90."
+  },
+  {
+   "nr": 3,
+   "niva": "förstå",
+   "fraga": "Pilarna på snittlinjen B-B pekar åt väster. Ett fönster sitter öster om linjen. Syns det i sektionen?",
+   "alternativ": {
+    "A": "Ja, med tunn linje i bakgrunden",
+    "B": "Ja, men bara med streckad linje",
+    "C": "Nej, det ligger bakom dig"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Då måste du titta åt öster.",
+    "B": "Streckat används för dolda kanter i blickens riktning."
+   },
+   "fb": "Sektionen visar det som skärs och det du har framför dig."
+  },
+  {
+   "nr": 4,
+   "niva": "minnas",
+   "fraga": "Hur högt över golvet ligger snittet i en vanlig planritning?",
+   "alternativ": {
+    "A": "Direkt över golvet, vid sockellisten",
+    "B": "Drygt en meter",
+    "C": "Strax under taket"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Då hade inga fönster synts.",
+    "C": "Då hade alla överskåp varit skurna."
+   },
+   "fb": "Ungefär 1,1 till 1,2 meter. Då går det genom de flesta fönster och dörrar."
+  },
+  {
+   "nr": 5,
+   "niva": "analysera",
+   "fraga": "I sektionen är en dörr ritad med tjock linje, men i planen går snittlinjen två meter från dörren. Vad är fel?",
+   "alternativ": {
+    "A": "Dörren ska ha tunn linje",
+    "B": "Dörren ska inte synas alls",
+    "C": "Snittlinjen ska flyttas till dörren"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Den ligger i blickens riktning, så den ska synas.",
+    "C": "Snittet får ligga där det säger mest. Det är sektionen som är fel."
+   },
+   "fb": "Dörren ligger bortom snittet. Då ritas den tunt."
+  },
+  {
+   "nr": 6,
+   "niva": "värdera",
+   "fraga": "Du får lägga ett enda snitt genom ett hus med trappa, badrum och garage. Var lägger du det?",
+   "alternativ": {
+    "A": "Mitt i huset, så att båda halvorna blir lika",
+    "B": "Vid ena gaveln, där det är minst att rita",
+    "C": "Genom trappan"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Mitten kan råka gå längs en vägg och visa nästan ingenting.",
+    "B": "Enkelt för dig, men läsaren får inget veta."
+   },
+   "fb": "Trappan binder ihop våningarna och är svårast att förstå utan höjder."
+  }
+ ]
+}

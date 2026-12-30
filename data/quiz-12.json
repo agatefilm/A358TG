@@ -1,0 +1,102 @@
+{
+ "modul": 12,
+ "titel": "Ett helt hus i Revit",
+ "fragor": [
+  {
+   "nr": 1,
+   "niva": "tillämpa",
+   "fraga": "Du vill ha ett sadeltak. Vilka kanter ska ha Defines Slope?",
+   "alternativ": {
+    "A": "De två långsidorna",
+    "B": "Alla fyra sidor",
+    "C": "De två gavlarna"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Då blir taket valmat, det lutar åt alla håll.",
+    "C": "Då får taket fel riktning, och långsidorna blir gavlar."
+   },
+   "fb": "Taket lutar från långsidorna upp mot nocken."
+  },
+  {
+   "nr": 2,
+   "niva": "förstå",
+   "fraga": "Vad är skillnaden mellan en bygglovshandling och en bygghandling av samma vägg?",
+   "alternativ": {
+    "A": "Bygglovet visar bara den våning som ändras",
+    "B": "Bygghandlingen visar varje skikt",
+    "C": "Bygglovet ritas alltid för hand"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Alla våningar ska vara med i båda.",
+    "C": "Båda görs digitalt."
+   },
+   "fb": "Kommunen behöver förstå huset. Den som bygger behöver kunna såga till det."
+  },
+  {
+   "nr": 3,
+   "niva": "tillämpa",
+   "fraga": "Huset är 8 m brett och taket lutar 30 grader. Hur högt över väggens överkant ligger nocken, om du räknar från väggens utsida?",
+   "alternativ": {
+    "A": "4,6 m",
+    "B": "4,0 m",
+    "C": "2,3 m"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Du räknade med hela bredden. Nocken ligger mitt på.",
+    "B": "Det är halva bredden, inte höjden."
+   },
+   "fb": "4 · tan 30° = 4 · 0,577 = 2,3 m."
+  },
+  {
+   "nr": 4,
+   "niva": "analysera",
+   "fraga": "Vägglistan ger 180 m² yttervägg. Huset är 8 × 6 m och väggen 2,7 m hög. Vad gör du?",
+   "alternativ": {
+    "A": "Letar efter dubbla väggar",
+    "B": "Beställer 180 m² och lite extra",
+    "C": "Drar bort fönstren från 180"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "28 · 2,7 är ungefär 76. Något är grovt fel.",
+    "C": "Fönstren är redan borträknade, och de förklarar inte 100 m²."
+   },
+   "fb": "Omkretsen är 28 m, så väggen är ungefär 76 m². Räkna alltid ett överslag först."
+  },
+  {
+   "nr": 5,
+   "niva": "förstå",
+   "fraga": "Varför ska alla fasader ha samma skala?",
+   "alternativ": {
+    "A": "Revit kan bara ha en skala per blad",
+    "B": "Annars går de inte att jämföra",
+    "C": "Kommunen har förbjudit andra skalor"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Varje vy har sin egen skala. Det är därför det kan bli fel.",
+    "C": "Det är ett krav för läsarens skull, inte ett förbud."
+   },
+   "fb": "Ögat jämför storlek innan det läser siffror."
+  },
+  {
+   "nr": 6,
+   "niva": "värdera",
+   "fraga": "Du hinner bara göra en detalj ordentligt. Vilken säger mest om huset?",
+   "alternativ": {
+    "A": "Ett fönsterhandtag i 1:1",
+    "B": "En innerdörr i 1:5",
+    "C": "Takfoten i 1:10"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Det väljer beställaren ur en katalog.",
+    "B": "Den har varken med regn, värme eller last att göra."
+   },
+   "fb": "Där möts tak, vägg, isolering och ångspärr. Det är där hus blir blöta."
+  }
+ ]
+}

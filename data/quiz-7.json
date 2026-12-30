@@ -1,0 +1,102 @@
+{
+ "modul": 7,
+ "titel": "AutoCAD: rita ett rum",
+ "fragor": [
+  {
+   "nr": 1,
+   "niva": "minnas",
+   "fraga": "Hur avbryter du ett kommando som du har startat av misstag?",
+   "alternativ": {
+    "A": "Med Ctrl och Z",
+    "B": "Med Esc",
+    "C": "Genom att klicka utanför ritytan"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Det ångrar det förra du gjorde. Kommandot kan fortfarande vara igång.",
+    "C": "Då tror programmet att du svarade med en punkt."
+   },
+   "fb": "Esc, gärna två gånger. Då är programmet ledigt igen."
+  },
+  {
+   "nr": 2,
+   "niva": "tillämpa",
+   "fraga": "Du har börjat en linje i 500,500 och vill rita 2000 åt höger. Vad skriver du?",
+   "alternativ": {
+    "A": "2000,0",
+    "B": "@0,2000",
+    "C": "@2000,0"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Det är en punkt räknad från origo. Linjen skulle gå snett neråt.",
+    "B": "Första talet är i sidled, det andra uppåt."
+   },
+   "fb": "@ betyder härifrån. Först i sidled, sedan uppåt."
+  },
+  {
+   "nr": 3,
+   "niva": "förstå",
+   "fraga": "Du ritar ett rum där insidan är 4000 × 3000 och väggen är 150. Du har ritat en rektangel på 4000 × 3000. Åt vilket håll går OFFSET?",
+   "alternativ": {
+    "A": "Utåt",
+    "B": "Inåt",
+    "C": "Det spelar ingen roll, väggen blir lika tjock"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Då blir rummet bara 3700 × 2700.",
+    "C": "Väggen blir lika tjock, men rummet får fel storlek."
+   },
+   "fb": "Måttet du har är insidan, så väggen läggs utanför."
+  },
+  {
+   "nr": 4,
+   "niva": "analysera",
+   "fraga": "AREA svarar 12 000 000. Kursaren har ritat ett rum på 4 × 3 meter. Vad stämmer?",
+   "alternativ": {
+    "A": "Något är fel, för rummet är 12 kvadratmeter",
+    "B": "Rätt, för svaret är i kvadratmillimeter",
+    "C": "Fel mall, för svaret borde vara i meter"
+   },
+   "ratt": "B",
+   "varfor": {
+    "A": "Det är samma area i en annan enhet.",
+    "C": "Enheten är millimeter i båda fallen."
+   },
+   "fb": "12 000 000 mm² delat med en miljon är 12 m²."
+  },
+  {
+   "nr": 5,
+   "niva": "tillämpa",
+   "fraga": "Du startar TRIM och klickar på en vägg som inget korsar. Hela väggen försvinner. Vad gör du?",
+   "alternativ": {
+    "A": "Ritar om hela väggen från början med LINE",
+    "B": "Tar bort resten av rummet också",
+    "C": "Ångrar och ritar en korsande linje"
+   },
+   "ratt": "C",
+   "varfor": {
+    "A": "Det fungerar, men det är onödigt arbete.",
+    "B": "Det gör det bara värre."
+   },
+   "fb": "Trim klipper vid korsningar. Utan korsning finns ingen gräns."
+  },
+  {
+   "nr": 6,
+   "niva": "värdera",
+   "fraga": "Skrivbordet på skolans dator är fullt av filer som heter Drawing1 till Drawing9. Vad är den största risken?",
+   "alternativ": {
+    "A": "Att någon lämnar in fel ritning",
+    "B": "Att datorn blir långsam av så många ritningar",
+    "C": "Att AutoCAD vägrar öppna dem"
+   },
+   "ratt": "A",
+   "varfor": {
+    "B": "Nio små filer märks inte.",
+    "C": "Programmet öppnar dem utan problem. Det är du som inte vet vilken som är vilken."
+   },
+   "fb": "Ett tydligt namn från början kostar fem sekunder."
+  }
+ ]
+}
