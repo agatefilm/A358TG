@@ -25,7 +25,8 @@
     "inlamning_2": "https://hb.instructure.com/courses/13607/modules/items/332216",
     "tentamen": "https://hb.instructure.com/courses/13607/modules/items/332217",
     "ovningstenta": "https://hb.instructure.com/courses/13607/modules/items/332218",
-    "kursplan": ""
+    "kursplan": "https://hb.instructure.com/courses/13607/files/1537567",
+    "kursrapport": "https://hb.instructure.com/courses/13607/files/1537566"
   },
   "canvas_etiketter": {
     "start": "Kursrummet",
@@ -34,7 +35,8 @@
     "inlamning_2": "Inlämning 2 (uppgift)",
     "tentamen": "Tentamen i Inspera",
     "ovningstenta": "Övningsquizet, 200 frågor",
-    "kursplan": "Kursplanen"
+    "kursplan": "Kursplanen",
+    "kursrapport": "Kursrapporten"
   },
   "canvas_villkor": "",
   "hb_play": {
