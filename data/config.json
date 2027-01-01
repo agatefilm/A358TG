@@ -5,9 +5,9 @@
     "ar": "Våren 2027",
     "hp": "7,5 hp",
     "larare": "Kimmo Kurkinen och Michael Johansson",
-    "uppdaterad": "2026-12-26",
-    "bas_url": "",
-    "kronox": ""
+    "uppdaterad": "2027-01-01",
+    "bas_url": "https://agatefilm.github.io/A358TG/",
+    "kronox": "https://schema.hb.se/setup/jsp/Schema.jsp?sprak=SV&sokMedAND=false&intervallAntal=6&startDatum=idag&intervallTyp=m&resurser=k.A358TG-20271-R52V7-"
   },
   "progression": {
     "spara": true,
@@ -19,12 +19,12 @@
     "film_efter_klick": false
   },
   "canvas": {
-    "start": "",
-    "filer": "",
-    "inlamning_1": "",
-    "inlamning_2": "",
-    "tentamen": "",
-    "ovningstenta": "",
+    "start": "https://hb.instructure.com/courses/13607",
+    "filer": "https://hb.instructure.com/courses/13607/modules/items/332214",
+    "inlamning_1": "https://hb.instructure.com/courses/13607/modules/items/332215",
+    "inlamning_2": "https://hb.instructure.com/courses/13607/modules/items/332216",
+    "tentamen": "https://hb.instructure.com/courses/13607/modules/items/332217",
+    "ovningstenta": "https://hb.instructure.com/courses/13607/modules/items/332218",
     "kursplan": ""
   },
   "canvas_etiketter": {
